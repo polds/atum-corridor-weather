@@ -27,7 +27,7 @@
 		"probe-identity": "node scripts/derive-probe-identity.mjs"
 	},
 	"dependencies": {
-		"zod": "3.25.76"
+		"zod": "4.6.7"
 	},
 	"devDependencies": {
 		"@atumlabs/payment-gateway-client": "6.0.0",
