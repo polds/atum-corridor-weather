@@ -31,15 +31,15 @@
 	},
 	"devDependencies": {
 		"@atumlabs/payment-gateway-client": "6.0.0",
-		"@biomejs/biome": "2.6.8",
+		"@biomejs/biome": "2.6.9",
 		"@cloudflare/vitest-pool-workers": "0.23.0",
-		"@cloudflare/workers-types": "5.20261121.1",
+		"@cloudflare/workers-types": "5.20261125.1",
 		"@vitest/coverage-istanbul": "4.1.12",
 		"esbuild": "0.28.2",
 		"ethers": "6.17.0",
 		"typescript": "5.9.3",
 		"vitest": "4.1.12",
-		"wrangler": "4.166.0"
+		"wrangler": "4.168.0"
 	},
 	"packageManager": "pnpm@10.28.0",
 	"pnpm": {
